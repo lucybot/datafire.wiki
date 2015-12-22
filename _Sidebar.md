@@ -3,4 +3,4 @@
 [Edit](https://github.com/bobby-brennan/datafire/wiki)
 
 [Daemons](Daemons)
-* [Making your first Daemon](FirstDaemon)
+* [Making your first Daemon](Getting Started)
