@@ -2,5 +2,10 @@
 
 [Edit](https://github.com/bobby-brennan/datafire/wiki)
 
+[Getting Started](Getting Started)
+
+[Links](Links)
+
 [Daemons](Daemons)
-* [Making your first Daemon](Getting Started)
+
+[Troubleshooting](Troubleshooting)
