@@ -16,8 +16,8 @@ You can schedule a Daemon to fire up to **once per day**. Check the specific day
 Paid tiers grant you fine-grained access to Daemon scheduling. Scheduling works similar to [cron](https://en.wikipedia.org/wiki/Cron) in that you can specify the exact times you want your Daemon to fire.
 
 You can specify the following fields in your schedule:
-* second (Custom deployments only)
-* minute (Business tier and above)
+* second *(Custom deployments only)*
+* minute *(Business tier and above)*
 * hour
 * dayOfWeek
 * dayOfMonth
