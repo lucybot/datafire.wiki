@@ -4,4 +4,4 @@ Make sure you've authorized the API in question in the Settings section of the D
 
 ## Malformed responses
 
-Currenlty we only support JSON and certain XML schemas as output. You may have to specify a format parameter in your request, e.g. {format: 'json'}.
+Currenlty we only support JSON and certain XML schemas as output. You may have to specify a format parameter in your request, e.g. `{format: 'json'}`.
