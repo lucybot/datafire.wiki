@@ -5,7 +5,7 @@ DataFire Daemons automate the movement and processing of data between APIs, data
 [Explore Daemons](https://datafire.io/explore)
 
 ## Getting Started
-The easiest way to get started is to choose and modify an [existing Daemon](datafire.io/explore). You can also visit the [Getting Started](Getting Started) page to read about how to build your own.
+The easiest way to get started is to choose and modify an [existing Daemon](https://datafire.io/explore). You can also visit the [Getting Started](Getting Started) page to read about how to build your own.
 
 ## Requests
 DataFire performs all the low-level work necessary to call a given API. You simply need to supply your parameters, and DataFire will authenticate and construct the request.
@@ -35,7 +35,7 @@ In subsequent steps, the API's response will be available in the `data` paramete
 ## Scheduling
 DataFire Daemons can be scheduled to run automatically on a precise schedule. Different tiers expose different levels of granularity.
 
-To schedule a Daemon, open it in [the editor](datafire.io/editor) by clicking its edit button in [the dashboard](datafire.io/dashboard) or opening a pre-built Daemon from the [explore page](datafire.io/explore). When you click the "Save" button, the schedule will appear in a popup.
+To schedule a Daemon, open it in [the editor](https://datafire.io/editor) by clicking its edit button in [the dashboard](https://datafire.io/dashboard) or opening a pre-built Daemon from the [explore page](https://datafire.io/explore). When you click the "Save" button, the schedule will appear in a popup.
 
 ### Free tier
 You can schedule a Daemon to fire up to **once per day**. Check the specific days of the week you want the Daemon to fire (or leave them all blank to fire every day), and select the time of day it should fire.
