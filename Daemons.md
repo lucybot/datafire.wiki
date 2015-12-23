@@ -32,6 +32,8 @@ function request(data) {
 
 In subsequent steps, the API's response will be available in the `data` parameter. For instance, if the reddit call above was our first step, the list of stories returned will be in `data[0]`. If you send an array of requests (as in the second example), `data[0][0]` will contain the first response (r/worldnews stories), `data[0][1]` will contain the second response (r/programming stories), etc.
 
+You can also return an empty array `[]` to skip calling a particular endpoint.
+
 ## Scheduling
 DataFire Daemons can be scheduled to run automatically on a precise schedule. Different tiers expose different levels of granularity.
 
