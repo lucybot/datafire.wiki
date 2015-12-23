@@ -54,7 +54,7 @@ You can specify the following fields in your schedule:
 * month
 
 Each field is a list of numbers - when the current time matches those numbers exactly, the Daemon will fire. Blank fields are treated with the following rules
-* If all fields are left blank, the Daemon will never 
+* If all fields are left blank, the Daemon will never fire
 * If a blank field is less granular than a specified field, it is treated as a wildcard
 * If a blank field is more granular than a specified field, it is treated as empty
 
