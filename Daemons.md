@@ -55,19 +55,31 @@ You can specify the following fields in your schedule:
 
 Each field is a list of numbers - when the current time matches those numbers exactly, the Daemon will fire. Blank fields are treated with the following rules
 * If all fields are left blank, the Daemon will never fire
-* If a blank field is less granular than a specified field, it is treated as a wildcard
-* If a blank field is more granular than a specified field, it is treated as empty
+* If an unspecified field is *less granular* than a specified field, it is treated as a *wildcard*
+* If an unspecified field is *more granular* than a specified field, it is treated as "0"
 
-For example, to fire at 5:30AM and 8:30AM on Monday and Tuesday:
-* minute: 33
+This might sound confusing, but some examples should help to clear things up:
+
+To fire at 5:30AM and 8:30AM on Monday and Tuesday:
+* minute: 30
 * hour: 5,8
 * dayOfWeek: 1,2
 
-To fire on the hour, every hour:
+To fire every hour, on the hour:
 * minute: 0
 
-Or equivalently:
+or equivalently:
 * hour: 0,1,2,3,4,5,...,23
 
-Or to fire every minute:
-* second: 0
+To fire at 20 minutes past the hour, every hour, only in January:
+* minute: 20
+* month: 1
+
+### Indexing
+DataFire uses the same indices for time periods as JavaScript dates and MomentJS.  Specifically:
+* second: 0 = start
+* minute: 0 = start
+* hour: 0 = midnight 
+* dayOfWeek: 0 = Sunday
+* dayOfMonth: 1 = First day of month (0 is undefined)
+* month: 0 = January
