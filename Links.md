@@ -26,6 +26,17 @@ To add your API **from scratch**:
   * See the [Swagger spec](https://github.com/swagger-api/swagger-spec/blob/master/versions/2.0.md) for features and formatting
   * You can use [Swagger Editor](http://editor.swagger.io/#/) for help designing and validating your Swagger file
 
+### Authorization
+DataFire supports three major authorization flows (the same supported by Swagger):
+* Basic authorization (username/password)
+* API Keys
+* OAuth 2.0
+
+For basic authorization and API keys, you'll just need to add a [securityDefinitions object](https://github.com/swagger-api/swagger-spec/blob/master/versions/2.0.md#securityDefinitionsObject) to your Swagger file.
+
+For OAuth 2.0, you'll also need to contact info@datafire.io so that we can add DataFire as a client. Expected turnaround for OAuth 2.0 integrations is 24 hours.
+
+We also support OAuth 1.0 on a case-by-case basis. Contact info@datafire.io for more information.
 
 ## Adding an RSS Feed
 * Visit [the Link Editor](https://datafire.io/link?add=feed)
