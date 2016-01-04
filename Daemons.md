@@ -73,7 +73,7 @@ or equivalently:
 
 To fire at 20 minutes past the hour, every hour, only in January:
 * minute: 20
-* month: 1
+* month: 0
 
 ### Indexing
 DataFire uses the same indices for time periods as [JavaScript Dates](http://www.w3schools.com/jsref/jsref_obj_date.asp) and [MomentJS](http://momentjs.com).  Specifically:
