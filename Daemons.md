@@ -39,10 +39,10 @@ DataFire Daemons can be scheduled to run automatically on a precise schedule. Di
 
 To schedule a Daemon, open it in [the editor](https://datafire.io/editor) by clicking its edit button in [the dashboard](https://datafire.io/dashboard) or opening a pre-built Daemon from the [explore page](https://datafire.io/explore). When you click the "Save" button, the schedule will appear in a popup.
 
-### Free tier
+### Simple
 You can schedule a Daemon to fire up to **once per day**. Check the specific days of the week you want the Daemon to fire (or leave them all blank to fire every day), and select the time of day it should fire.
 
-### Paid tiers
+### Advanced
 Paid tiers grant you fine-grained access to Daemon scheduling. Scheduling works similar to [cron](https://en.wikipedia.org/wiki/Cron) in that you can specify the exact times you want your Daemon to fire.
 
 You can specify the following fields in your schedule:
