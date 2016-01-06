@@ -7,8 +7,8 @@
 [Links](Links)
 
 [Daemons](Daemons)
-* [Constructing Requests](Requests)
-* [Scheduling](Scheduling)
+  [Constructing Requests](Requests)
+  [Scheduling](Scheduling)
 
 [Troubleshooting](Troubleshooting)
 
