@@ -8,9 +8,9 @@
 
 [Daemons](Daemons)
 
-  [Constructing Requests](Requests)
+  + [Constructing Requests](Requests)
 
-  [Scheduling](Scheduling)
+  + [Scheduling](Scheduling)
 
 [Troubleshooting](Troubleshooting)
 
