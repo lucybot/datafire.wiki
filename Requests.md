@@ -27,7 +27,7 @@ You can also return an empty array `[]` to skip calling a particular endpoint.
 ## Features
 We provide a handful of features and libraries to make it easier to work with DataFire.
 
-### `console.log`
+### console.log
 While DataFire doesn't support access to all of JavaScript's APIs, we've mocked `console.log` to help you debug your Daemons. When the Daemon is run in the browser, log statements will be shown above the API response.
 
 ### Libraries
