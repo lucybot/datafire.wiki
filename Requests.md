@@ -46,6 +46,8 @@ function request(data) {
 }
 ```
 
+Note that if you're running the Daemon in your browser, you will need to **save the Daemon** if you want changes to the `storage` variable to be pushed to the server.
+
 ### Globals
 Use the `global` variable to share data and functions between different steps of the Daemon.
 
