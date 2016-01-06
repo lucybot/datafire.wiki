@@ -1,4 +1,3 @@
-## Scheduling
 DataFire Daemons can be scheduled to run automatically on a precise schedule. Different tiers expose different levels of granularity.
 
 To schedule a Daemon, open it in [the editor](https://datafire.io/editor) by clicking its edit button in [the dashboard](https://datafire.io/dashboard) or opening a pre-built Daemon from the [explore page](https://datafire.io/explore). When you click the "Save" button, the schedule will appear in a popup.
