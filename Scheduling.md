@@ -21,7 +21,7 @@ Each field is a list of numbers - when the current time matches those numbers ex
 * If an unspecified field is *less granular* than a specified field, it is treated as a *wildcard*
 * If an unspecified field is *more granular* than a specified field, it is treated as "0"
 
-This might sound confusing, but some examples should help to clear things up:
+This is easiest to see with a few examples.
 
 To fire at 5:30AM and 8:30AM on Monday and Tuesday:
 * minute: 30
