@@ -10,3 +10,7 @@ Make sure you've authorized the API in question in the Settings section of the D
 ### Malformed responses
 
 Currenlty we only support JSON and certain XML schemas as output. You may have to specify a format parameter in your request, e.g. `{format: 'json'}`.
+
+### ECONNRESET
+
+Your task is likely using too many resources and is being pre-empted. We are working on improving this debug message to be more descriptive. Please contact us if you're seeing this error repeatedly.
