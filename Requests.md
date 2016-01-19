@@ -1,6 +1,6 @@
 DataFire performs all the low-level work necessary to call a given API. You simply need to supply your parameters, and DataFire will authenticate and construct the request.
 
-Each step in the Daemon calls a single endpoint of a particular API. In the editor, if you click on a step, you'll see a small text editor where you can construct the request. You should write a function that returns a JavaScript object with your parameters. For instance, to get the feed from a particular subreddit:
+Each step in the Daemon calls a single endpoint of a particular API. In the editor, if you click on a step, you'll see a text editor where you can construct the request. You should write a function that returns a JavaScript object with your parameters. For instance, to get the feed from a particular subreddit:
 
 ```js
 function request(data) {
