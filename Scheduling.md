@@ -23,16 +23,13 @@ Each field is a list of numbers - when the current time matches those numbers ex
 
 This is easiest to see with a few examples.
 
+To fire every hour, at 15 minutes past:
+* minute: 15
+
 To fire at 5:30AM and 8:30AM on Monday and Tuesday:
 * minute: 30
 * hour: 5,8
 * dayOfWeek: 1,2
-
-To fire every hour, on the hour:
-* minute: 0
-
-or equivalently:
-* hour: 0,1,2,3,4,5,...,23
 
 To fire at 20 minutes past the hour, every hour, only in January:
 * minute: 20
