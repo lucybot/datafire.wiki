@@ -35,6 +35,15 @@ DataFire scripts have access to [momentjs](http://momentjs.com/) for working wit
 
 If there are any additional libraries you'd like to see, [let us know](mailto:info@datafire.io)!
 
+```js
+function request(data) {
+  return {
+    ids: _.pluck(data[0], 'id'),
+    start_date: moment().subtract(1, 'day').format('YYYY-MM-DDDD'),
+  }
+}
+```
+
 ### Storage
 You're allotted 100KB of storage in each Daemon. This allows you to persist JSON serializable data between fires, e.g. to keep track of what items you've seen, or to iterate over different pages each time to the Daemon runs.
 
