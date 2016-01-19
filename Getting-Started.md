@@ -1,6 +1,9 @@
 DataFire Daemons automate the movement and processing of data between APIs, databases, and other web services. After connecting Links like Gmail, Trello, MongoDB, and GitHub, you can schedule Daemons to run every day, hour, or minute.
 
 ### Creating a Daemon
+
+You can create a new Daemon at [https://datafire.io/editor](https://datafire.io/editor).
+
 At each step, the Daemon can execute one or more parallel requests to a given Link. The Daemon also has access to the responses from all previous steps.
 
 For example, for our first Step, we can get the RSS feed for a Reddit sub:
