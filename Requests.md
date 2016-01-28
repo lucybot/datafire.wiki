@@ -1,6 +1,6 @@
 DataFire performs all the low-level work necessary to call a given API. You simply need to supply your parameters, and DataFire will authenticate and construct the request.
 
-Each step in the Daemon calls a single endpoint of a particular API. In the editor, if you click on a step, you'll see a text editor where you can construct the request. You should write a function that returns a JavaScript object with your parameters. For instance, to get the feed from a particular subreddit:
+Each step in the Dataflow calls a single endpoint of a particular API. In the editor, if you click on a step, you'll see a text editor where you can construct the request. You should write a function that returns a JavaScript object with your parameters. For instance, to get the feed from a particular subreddit:
 
 ```js
 function request(data) {
@@ -28,7 +28,7 @@ You can also return an empty array `[]` to skip calling a particular endpoint.
 We provide a handful of features and libraries to make it easier to work with DataFire.
 
 ### console.log
-While DataFire doesn't support access to all of JavaScript's APIs, we've mocked `console.log` to help you debug your Daemons. When the Daemon is run in the browser, log statements will be shown above the API response.
+While DataFire doesn't support access to all of JavaScript's APIs, we've mocked `console.log` to help you debug your Dataflows. When the Dataflow is run in the browser, log statements will be shown above the API response.
 
 ### Libraries
 DataFire scripts have access to [momentjs](http://momentjs.com/) for working with dates/times, and [lodash](https://lodash.com/docs) for manipulating data.
@@ -45,9 +45,9 @@ function request(data) {
 ```
 
 ### Storage
-You're allotted 100KB of storage in each Daemon. This allows you to persist JSON serializable data between fires, e.g. to keep track of what items you've seen, or to iterate over different pages each time to the Daemon runs.
+You're allotted 100KB of storage in each Dataflow. This allows you to persist JSON serializable data between fires, e.g. to keep track of what items you've seen, or to iterate over different pages each time to the Dataflow runs.
 
-For instance, the following request will get page 1 the first time the Daemon runs, page 2 the second time, and so on:
+For instance, the following request will get page 1 the first time the Dataflow runs, page 2 the second time, and so on:
 
 ```js
 function request(data) {
@@ -58,10 +58,10 @@ function request(data) {
 }
 ```
 
-Note that if you're running the Daemon in your browser, you will need to **save the Daemon** if you want changes to the `storage` variable to be pushed to the server.
+Note that if you're running the Dataflow in your browser, you will need to **save the Dataflow** if you want changes to the `storage` variable to be pushed to the server.
 
 ### Globals
-Use the `global` variable to share data and functions between different steps of the Daemon.
+Use the `global` variable to share data and functions between different steps of the Dataflow.
 
 ##### Step 1
 ```js

@@ -1,12 +1,12 @@
-DataFire Daemons can be scheduled to run automatically on a precise schedule. Different tiers expose different levels of granularity.
+DataFire Dataflows can be scheduled to run automatically on a precise schedule. Different tiers expose different levels of granularity.
 
-To schedule a Daemon, open it in [the editor](https://datafire.io/editor) by clicking its edit button in [the dashboard](https://datafire.io/dashboard) or opening a pre-built Daemon from the [explore page](https://datafire.io/explore). When you click the "Save" button, the schedule will appear in a popup.
+To schedule a Dataflow, open it in [the editor](https://datafire.io/editor) by clicking its edit button in [the dashboard](https://datafire.io/dashboard) or opening a pre-built Dataflow from the [explore page](https://datafire.io/explore). When you click the "Save" button, the schedule will appear in a popup.
 
 ### Simple
-You can schedule a Daemon to fire up to **once per day**. Check the specific days of the week you want the Daemon to fire (or leave them all blank to fire every day), and select the time of day it should fire.
+You can schedule a Dataflow to fire up to **once per day**. Check the specific days of the week you want the Dataflow to fire (or leave them all blank to fire every day), and select the time of day it should fire.
 
 ### Advanced
-Paid tiers grant you fine-grained access to Daemon scheduling. Scheduling works similar to [cron](https://en.wikipedia.org/wiki/Cron) in that you can specify the exact times you want your Daemon to fire.
+Paid tiers grant you fine-grained access to Dataflow scheduling. Scheduling works similar to [cron](https://en.wikipedia.org/wiki/Cron) in that you can specify the exact times you want your Dataflow to fire.
 
 You can specify the following fields in your schedule:
 * second *(Custom deployments only)*
@@ -16,8 +16,8 @@ You can specify the following fields in your schedule:
 * dayOfMonth
 * month
 
-Each field is a list of numbers - when the current time matches those numbers exactly, the Daemon will fire. Blank fields are treated with the following rules
-* If all fields are left blank, the Daemon will never fire
+Each field is a list of numbers - when the current time matches those numbers exactly, the Dataflow will fire. Blank fields are treated with the following rules
+* If all fields are left blank, the Dataflow will never fire
 * If an unspecified field is *less granular* than a specified field, it is treated as a *wildcard*
 * If an unspecified field is *more granular* than a specified field, it is treated as "0"
 

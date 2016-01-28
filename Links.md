@@ -1,4 +1,4 @@
-Links are the APIs, Databases, and RSS feeds you connect together to make a Daemon. While there are over 200 public Links already available, you can use the Link editor to add your own.
+Links are the APIs, Databases, and RSS feeds you connect together to make a Dataflow. While there are over 200 public Links already available, you can use the Link editor to add your own.
 
 ## Adding an API
 We support importing APIs from the following formats:
