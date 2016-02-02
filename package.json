@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/bobby-brennan/datafire.wiki#readme",
   "dependencies": {
-    "wiki-serve": "^1.0.0"
+    "wiki-serve": "^1.2.0"
   }
 }
